@@ -1,0 +1,7 @@
+"C:\Users\andre\PycharmProjects\home work1\.venv\Scripts\python.exe" "C:\Users\andre\PycharmProjects\home work1\homework 2.py"
+0 0b0
+3 0b11
+False
+1 0b1
+0 0b0
+
