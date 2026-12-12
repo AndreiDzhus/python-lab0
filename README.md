@@ -4,7 +4,7 @@ Andrei
 
 G7
 
-Самостоятельная работа 0
+Самостоятельная работа 1
 
 https://github.com/AndreiDzhus
 
