@@ -1,0 +1,4 @@
+C:\Users\andre\PycharmProjects\homework1\.venv\Scripts\python.exe C:\Users\andre\PycharmProjects\homework1\main.py
+13
+
+Process finished with exit code 0
