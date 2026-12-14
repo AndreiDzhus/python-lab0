@@ -1,0 +1,4 @@
+C:\Users\andre\PycharmProjects\PythonProject2\.venv\Scripts\python.exe "C:\Users\andre\PycharmProjects\PythonProject2\homework 4\homework 4.py"
+Linked list: 5 -> 20 (довжина: 2)
+
+Process finished with exit code 0
